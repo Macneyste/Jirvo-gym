@@ -4,7 +4,7 @@ Source of truth for task status is `docs/backlog.json`; this page summarises it.
 
 | Milestone | Scope | Done / Total |
 |-----------|-------|--------------|
-| M0 Foundation | docs, workspaces, API, shared, Expo, Supabase, CI | 3 / 7 |
+| M0 Foundation | docs, workspaces, API, shared, Expo, Supabase, CI | 4 / 7 |
 | M1 Auth & profiles | | 0 / 6 |
 | M2 Memberships & payments | | 0 / 6 |
 | M3 Check-ins | | 0 / 4 |
@@ -19,10 +19,10 @@ Source of truth for task status is `docs/backlog.json`; this page summarises it.
 - M0-01 Project docs, rules, backlog and design tokens
 - M0-02 npm workspaces root, TypeScript base config, editorconfig, LF line endings
 - M0-03 Express 5 API skeleton (`apps/api`): helmet, CORS allow-list, JSON 404/400/500 errors, `/health`; 6 Vitest + Supertest tests
+- M0-04 `@jirvo/shared` (Zod 4): roles + `hasRole`, profile and update-profile schemas, Somali phone validation, API error/health schemas; 5 tests
 
 ## Next (dependencies met)
 
-- M0-04 Shared Zod package
 - M0-05 Expo app scaffold with theme from tokens
 - M0-06 Supabase config and initial migration
 
