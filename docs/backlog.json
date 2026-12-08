@@ -4,13 +4,13 @@
   "tasks": [
     { "id": "M0-01", "milestone": "M0", "title": "Project docs, rules, backlog and design tokens", "deps": [], "status": "done" },
     { "id": "M0-02", "milestone": "M0", "title": "npm workspaces root, TypeScript base config, editorconfig", "deps": ["M0-01"], "status": "done" },
-    { "id": "M0-03", "milestone": "M0", "title": "Express API skeleton with /health, error handler and tests", "deps": ["M0-02"], "status": "todo" },
+    { "id": "M0-03", "milestone": "M0", "title": "Express API skeleton with /health, error handler and tests", "deps": ["M0-02"], "status": "done" },
     { "id": "M0-04", "milestone": "M0", "title": "Shared package with Zod schemas", "deps": ["M0-02"], "status": "todo" },
     { "id": "M0-05", "milestone": "M0", "title": "Expo app scaffold with Expo Router and theme from tokens", "deps": ["M0-02"], "status": "todo" },
     { "id": "M0-06", "milestone": "M0", "title": "Supabase project config and initial migration (profiles + roles)", "deps": ["M0-01"], "status": "todo" },
-    { "id": "M0-07", "milestone": "M0", "title": "CI workflow: typecheck, lint, test on push", "deps": ["M0-03", "M0-05"], "status": "todo" },
+    { "id": "M0-07", "milestone": "M0", "title": "CI workflow: typecheck, lint, test on push", "deps": ["M0-03", "M0-05"], "status": "done" },
 
-    { "id": "M1-01", "milestone": "M1", "title": "API auth middleware verifying Supabase JWT + role guard", "deps": ["M0-03", "M0-06"], "status": "todo" },
+    { "id": "M1-01", "milestone": "M1", "title": "API auth middleware verifying Supabase JWT + role guard", "deps": ["M0-03", "M0-06"], "status": "done" },
     { "id": "M1-02", "milestone": "M1", "title": "Mobile Supabase client and session provider", "deps": ["M0-05", "M0-06"], "status": "todo" },
     { "id": "M1-03", "milestone": "M1", "title": "Onboarding screens (purple hero)", "deps": ["M0-05"], "status": "todo" },
     { "id": "M1-04", "milestone": "M1", "title": "Sign up / sign in screens", "deps": ["M1-02"], "status": "todo" },
