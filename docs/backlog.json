@@ -3,7 +3,7 @@
   "statuses": ["todo", "in_progress", "done", "blocked"],
   "tasks": [
     { "id": "M0-01", "milestone": "M0", "title": "Project docs, rules, backlog and design tokens", "deps": [], "status": "done" },
-    { "id": "M0-02", "milestone": "M0", "title": "npm workspaces root, TypeScript base config, editorconfig", "deps": ["M0-01"], "status": "todo" },
+    { "id": "M0-02", "milestone": "M0", "title": "npm workspaces root, TypeScript base config, editorconfig", "deps": ["M0-01"], "status": "done" },
     { "id": "M0-03", "milestone": "M0", "title": "Express API skeleton with /health, error handler and tests", "deps": ["M0-02"], "status": "todo" },
     { "id": "M0-04", "milestone": "M0", "title": "Shared package with Zod schemas", "deps": ["M0-02"], "status": "todo" },
     { "id": "M0-05", "milestone": "M0", "title": "Expo app scaffold with Expo Router and theme from tokens", "deps": ["M0-02"], "status": "todo" },
