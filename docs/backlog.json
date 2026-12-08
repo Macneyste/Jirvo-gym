@@ -1,0 +1,49 @@
+{
+  "project": "Jirvo",
+  "statuses": ["todo", "in_progress", "done", "blocked"],
+  "tasks": [
+    { "id": "M0-01", "milestone": "M0", "title": "Project docs, rules, backlog and design tokens", "deps": [], "status": "done" },
+    { "id": "M0-02", "milestone": "M0", "title": "npm workspaces root, TypeScript base config, editorconfig", "deps": ["M0-01"], "status": "todo" },
+    { "id": "M0-03", "milestone": "M0", "title": "Express API skeleton with /health, error handler and tests", "deps": ["M0-02"], "status": "todo" },
+    { "id": "M0-04", "milestone": "M0", "title": "Shared package with Zod schemas", "deps": ["M0-02"], "status": "todo" },
+    { "id": "M0-05", "milestone": "M0", "title": "Expo app scaffold with Expo Router and theme from tokens", "deps": ["M0-02"], "status": "todo" },
+    { "id": "M0-06", "milestone": "M0", "title": "Supabase project config and initial migration (profiles + roles)", "deps": ["M0-01"], "status": "todo" },
+    { "id": "M0-07", "milestone": "M0", "title": "CI workflow: typecheck, lint, test on push", "deps": ["M0-03", "M0-05"], "status": "todo" },
+
+    { "id": "M1-01", "milestone": "M1", "title": "API auth middleware verifying Supabase JWT + role guard", "deps": ["M0-03", "M0-06"], "status": "todo" },
+    { "id": "M1-02", "milestone": "M1", "title": "Mobile Supabase client and session provider", "deps": ["M0-05", "M0-06"], "status": "todo" },
+    { "id": "M1-03", "milestone": "M1", "title": "Onboarding screens (purple hero)", "deps": ["M0-05"], "status": "todo" },
+    { "id": "M1-04", "milestone": "M1", "title": "Sign up / sign in screens", "deps": ["M1-02"], "status": "todo" },
+    { "id": "M1-05", "milestone": "M1", "title": "GET/PATCH /me profile endpoints", "deps": ["M1-01", "M0-04"], "status": "todo" },
+    { "id": "M1-06", "milestone": "M1", "title": "Profile screen with edit", "deps": ["M1-04", "M1-05"], "status": "todo" },
+
+    { "id": "M2-01", "milestone": "M2", "title": "Migration: membership_plans, memberships, payments + RLS", "deps": ["M0-06"], "status": "todo" },
+    { "id": "M2-02", "milestone": "M2", "title": "Plans API (list public, admin CRUD)", "deps": ["M1-01", "M2-01"], "status": "todo" },
+    { "id": "M2-03", "milestone": "M2", "title": "Memberships API (current, history, staff create)", "deps": ["M2-02"], "status": "todo" },
+    { "id": "M2-04", "milestone": "M2", "title": "Payments API (staff record, member history)", "deps": ["M2-03"], "status": "todo" },
+    { "id": "M2-05", "milestone": "M2", "title": "Home screen membership status card", "deps": ["M1-04", "M2-03"], "status": "todo" },
+    { "id": "M2-06", "milestone": "M2", "title": "Plans screen", "deps": ["M2-02", "M1-04"], "status": "todo" },
+
+    { "id": "M3-01", "milestone": "M3", "title": "Migration: check_ins + RLS", "deps": ["M2-01"], "status": "todo" },
+    { "id": "M3-02", "milestone": "M3", "title": "Check-in API with active-membership rule", "deps": ["M3-01", "M2-03"], "status": "todo" },
+    { "id": "M3-03", "milestone": "M3", "title": "Member check-in QR screen", "deps": ["M3-02"], "status": "todo" },
+    { "id": "M3-04", "milestone": "M3", "title": "Staff QR scanner screen", "deps": ["M3-02"], "status": "todo" },
+
+    { "id": "M4-01", "milestone": "M4", "title": "Migration: exercises, programs, workout logs + seed", "deps": ["M0-06"], "status": "todo" },
+    { "id": "M4-02", "milestone": "M4", "title": "Workouts API (programs, exercises, logs)", "deps": ["M4-01", "M1-01"], "status": "todo" },
+    { "id": "M4-03", "milestone": "M4", "title": "Workouts list and detail screens", "deps": ["M4-02", "M1-04"], "status": "todo" },
+    { "id": "M4-04", "milestone": "M4", "title": "Active workout logger screen", "deps": ["M4-03"], "status": "todo" },
+
+    { "id": "M5-01", "milestone": "M5", "title": "Migration + API: body measurements", "deps": ["M1-01"], "status": "todo" },
+    { "id": "M5-02", "milestone": "M5", "title": "Progress screen with charts", "deps": ["M5-01", "M4-02"], "status": "todo" },
+
+    { "id": "M6-01", "milestone": "M6", "title": "Migration + API: classes, sessions, bookings", "deps": ["M1-01"], "status": "todo" },
+    { "id": "M6-02", "milestone": "M6", "title": "Classes and booking screens", "deps": ["M6-01", "M1-04"], "status": "todo" },
+
+    { "id": "M7-01", "milestone": "M7", "title": "Staff member search + member detail", "deps": ["M2-04", "M3-02"], "status": "todo" },
+    { "id": "M7-02", "milestone": "M7", "title": "Admin plans and staff management", "deps": ["M2-02"], "status": "todo" },
+
+    { "id": "M8-01", "milestone": "M8", "title": "Somali/English i18n pass", "deps": ["M7-01"], "status": "todo" },
+    { "id": "M8-02", "milestone": "M8", "title": "Android release build (EAS)", "deps": ["M8-01"], "status": "todo" }
+  ]
+}
